@@ -24,3 +24,8 @@ print("Employeesno",e.getsno())
 print("Employeename",e.getname())
 print("Emploeecourse",e.getsno())
 print("Employeesalary",e.getname())
+
+
+
+
+
