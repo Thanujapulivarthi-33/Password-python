@@ -11,9 +11,6 @@ password = "".join(
     for _ in range(length)
 )
 print("\ngenerated password:")
-print(password)
-
-
-
+print(password
 
 
